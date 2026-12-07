@@ -1,0 +1,65 @@
+{
+  "fps": 50,
+  "clips": [
+    {
+      "file": "walk4_subject1.npz",
+      "source": "walk4_subject1.npz"
+    },
+    {
+      "file": "getup_prone_fallAndGetUp1_subject1_8166.npz",
+      "source": "fallAndGetUp1_subject1.npz",
+      "frames": [
+        8166,
+        8251
+      ]
+    },
+    {
+      "file": "getup_prone_fallAndGetUp1_subject1_3112.npz",
+      "source": "fallAndGetUp1_subject1.npz",
+      "frames": [
+        3112,
+        3188
+      ]
+    },
+    {
+      "file": "getup_prone_fallAndGetUp1_subject1_4946.npz",
+      "source": "fallAndGetUp1_subject1.npz",
+      "frames": [
+        4946,
+        5005
+      ]
+    },
+    {
+      "file": "getup_supine_fallAndGetUp1_subject1_3835.npz",
+      "source": "fallAndGetUp1_subject1.npz",
+      "frames": [
+        3835,
+        3975
+      ]
+    },
+    {
+      "file": "getup_supine_fallAndGetUp1_subject1_1414.npz",
+      "source": "fallAndGetUp1_subject1.npz",
+      "frames": [
+        1414,
+        1547
+      ]
+    },
+    {
+      "file": "getup_prone_fallAndGetUp3_subject1_475.npz",
+      "source": "fallAndGetUp3_subject1.npz",
+      "frames": [
+        475,
+        547
+      ]
+    },
+    {
+      "file": "getup_prone_fallAndGetUp3_subject1_2466.npz",
+      "source": "fallAndGetUp3_subject1.npz",
+      "frames": [
+        2466,
+        2534
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "robot": "RoboParty ROBOTO ORIGIN",
+  "gmr_commit": "f7bfaead0d0b896e6b74a64bc6948ca8b09d420b",
+  "gmr_config": "general_motion_retargeting/ik_configs/bvh_lafan1_to_rpo.json",
+  "clips": [
+    {
+      "file": "getup_prone_fallAndGetUp1_subject1_00732.npz",
+      "posture": "prone",
+      "fps": 50.0,
+      "start_frame": 732,
+      "end_frame_exclusive": 940,
+      "hold_frames": 38,
+      "frames": 246,
+      "duration_s": 4.9,
+      "original_bvh": "fallAndGetUp1_subject1.bvh",
+      "original_bvh_sha256": "8187569b98c3642fb1d491ad9fc483077804d8a6be2bc2e14180dfb26d56f495"
+    },
+    {
+      "file": "getup_prone_fallAndGetUp1_subject1_01095.npz",
+      "posture": "prone",
+      "fps": 50.0,
+      "start_frame": 1095,
+      "end_frame_exclusive": 1296,
+      "hold_frames": 38,
+      "frames": 239,
+      "duration_s": 4.76,
+      "original_bvh": "fallAndGetUp1_subject1.bvh",
+      "original_bvh_sha256": "8187569b98c3642fb1d491ad9fc483077804d8a6be2bc2e14180dfb26d56f495"
+    },
+    {
+      "file": "getup_prone_fallAndGetUp1_subject1_08110.npz",
+      "posture": "prone",
+      "fps": 50.0,
+      "start_frame": 8110,
+      "end_frame_exclusive": 8253,
+      "hold_frames": 38,
+      "frames": 181,
+      "duration_s": 3.6,
+      "original_bvh": "fallAndGetUp1_subject1.bvh",
+      "original_bvh_sha256": "8187569b98c3642fb1d491ad9fc483077804d8a6be2bc2e14180dfb26d56f495"
+    },
+    {
+      "file": "getup_prone_fallAndGetUp2_subject2_06214.npz",
+      "posture": "prone",
+      "fps": 50.0,
+      "start_frame": 6214,
+      "end_frame_exclusive": 6480,
+      "hold_frames": 38,
+      "frames": 304,
+      "duration_s": 6.06,
+      "original_bvh": "fallAndGetUp2_subject2.bvh",
+      "original_bvh_sha256": "6a165a1b3790c3acbf603df4c267edf7812f0bf3f648e20e5f49918ac4211d19"
+    },
+    {
+      "file": "getup_supine_fallAndGetUp1_subject1_00318.npz",
+      "posture": "supine",
+      "fps": 50.0,
+      "start_frame": 318,
+      "end_frame_exclusive": 550,
+      "hold_frames": 38,
+      "frames": 270,
+      "duration_s": 5.38,
+      "original_bvh": "fallAndGetUp1_subject1.bvh",
+      "original_bvh_sha256": "8187569b98c3642fb1d491ad9fc483077804d8a6be2bc2e14180dfb26d56f495"
+    },
+    {
+      "file": "getup_supine_fallAndGetUp1_subject5_01642.npz",
+      "posture": "supine",
+      "fps": 50.0,
+      "start_frame": 1642,
+      "end_frame_exclusive": 1786,
+      "hold_frames": 38,
+      "frames": 182,
+      "duration_s": 3.62,
+      "original_bvh": "fallAndGetUp1_subject5.bvh",
+      "original_bvh_sha256": "28b6583d317462d6884fccde7e0958fa867bd8386987d91e0a706b3255771fa2"
+    },
+    {
+      "file": "getup_supine_fallAndGetUp1_subject5_05794.npz",
+      "posture": "supine",
+      "fps": 50.0,
+      "start_frame": 5794,
+      "end_frame_exclusive": 5957,
+      "hold_frames": 38,
+      "frames": 201,
+      "duration_s": 4.0,
+      "original_bvh": "fallAndGetUp1_subject5.bvh",
+      "original_bvh_sha256": "28b6583d317462d6884fccde7e0958fa867bd8386987d91e0a706b3255771fa2"
+    },
+    {
+      "file": "getup_supine_fallAndGetUp2_subject2_02867.npz",
+      "posture": "supine",
+      "fps": 50.0,
+      "start_frame": 2867,
+      "end_frame_exclusive": 3120,
+      "hold_frames": 38,
+      "frames": 291,
+      "duration_s": 5.8,
+      "original_bvh": "fallAndGetUp2_subject2.bvh",
+      "original_bvh_sha256": "6a165a1b3790c3acbf603df4c267edf7812f0bf3f648e20e5f49918ac4211d19"
+    }
+  ]
+}
