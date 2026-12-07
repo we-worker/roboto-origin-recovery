@@ -37,7 +37,7 @@ DATA_ROOT="$(realpath -m ../datasets)"
 
 ## 启动 Viser
 
-将 `roboto-origin-recovery.pt` 和对应的 `SHA256SUMS` 放在 `weights/`。如果权重存放在别处，可以用 `--checkpoint` 传入路径。推理文件来自最终训练第 240 次迭代，包含策略和配置，约 35 MB。
+GitHub 仓库的 `weights/` 提供 `roboto-origin-recovery.pt` 和对应的 `SHA256SUMS`。如果权重存放在别处，可以用 `--checkpoint` 传入路径。推理文件来自最终训练第 240 次迭代，包含策略和配置，约 35 MB。
 
 ```bash
 (cd weights && sha256sum -c SHA256SUMS)
@@ -84,4 +84,4 @@ done
 
 源码沿用 PartyMimic 的 MIT 许可，并保留上游第三方声明。完整机器人资产由 RoboParty GMR 提供。源码包通过上面的步骤获取资产和数据。[PartyMimic](https://github.com/Roboparty/PartyMimic) · [RoboParty GMR](https://github.com/Roboparty/GMR) · [第三方声明](../THIRD_PARTY_NOTICES.md)
 
-原始 LAFAN1 数据采用 CC BY-NC-ND 4.0。重定向后的动作在本地生成。权重以 LAFAN1 为训练来源单独交付，源码的 MIT 许可适用于代码。公开上传权重前，需确认训练数据条款对该权重再分发的适用范围。[LAFAN1 数据与许可](https://github.com/ubisoft/ubisoft-laforge-animation-dataset)
+原始 LAFAN1 数据采用 CC BY-NC-ND 4.0。重定向后的动作在本地生成。权重使用 LAFAN1 训练。仓库的 MIT 许可适用于源码。[LAFAN1 数据与许可](https://github.com/ubisoft/ubisoft-laforge-animation-dataset)

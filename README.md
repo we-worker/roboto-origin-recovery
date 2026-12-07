@@ -5,3 +5,5 @@
 ROBOTO ORIGIN 适配与倒地起身扩展由 **darkarc** 开发。
 
 [安装、数据准备、Viser 演示与训练](docs/roboto-origin.md) · [MIT 许可](LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md)
+
+[下载第 240 次迭代的推理权重](https://github.com/we-worker/roboto-origin-recovery/raw/refs/heads/main/weights/roboto-origin-recovery.pt) · [SHA-256 校验](weights/SHA256SUMS) · [权重来源](weights/README.md)
